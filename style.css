@@ -1,13 +1,13 @@
 body {
     font-family: Arial;
-    background: lightblue;
+    background: blue;
 }
 
 .container {
     width: 300px;
     margin: 100px auto;
     padding: 25px;
-    background: white;
+    background: black;
     text-align: center;
     border-radius: 10px;
 }
